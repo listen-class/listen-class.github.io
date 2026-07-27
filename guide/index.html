@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>林森课堂文档 · Listen Class</title>
+  <meta name="description" content="林森课堂 / Listen Class 产品文档：PRD、交互、设计系统、三端对齐与工程约定。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css" />
+  <style>
+    :root {
+      --theme-color: #315e51;
+      --ink: #1f2a27;
+      --muted: #6f7873;
+      --shell: #f4f1eb;
+    }
+    body {
+      font-family: "Source Sans 3", "PingFang SC", "Hiragino Sans GB", sans-serif;
+      background: var(--shell);
+      color: var(--ink);
+    }
+    .sidebar {
+      background: #fbfaf7;
+      border-right: 1px solid #e4e2dc;
+    }
+    .sidebar .app-name a {
+      font-family: "Noto Serif SC", "Songti SC", serif;
+      font-weight: 700;
+      color: var(--ink) !important;
+    }
+    .sidebar ul li a {
+      color: #59635e;
+    }
+    .sidebar ul li.active > a {
+      color: #244f5c;
+      background: #e8f0f1;
+      border-right: none;
+    }
+    .app-nav a {
+      color: #356b7a;
+    }
+    .markdown-section {
+      max-width: 860px;
+    }
+    .markdown-section h1,
+    .markdown-section h2 {
+      font-family: "Noto Serif SC", "Songti SC", serif;
+      font-weight: 700;
+    }
+    .markdown-section a {
+      color: #356b7a;
+    }
+  </style>
+</head>
+<body>
+  <div id="app">加载文档…</div>
+  <script>
+    window.$docsify = {
+      name: "林森课堂",
+      nameLink: "/",
+      repo: "https://github.com/listen-class/listen-class.github.io",
+      loadSidebar: true,
+      subMaxLevel: 2,
+      auto2top: true,
+      homepage: "README.md",
+      search: {
+        placeholder: "搜索文档",
+        noData: "无结果",
+        paths: "auto",
+      },
+      alias: {
+        "/.*/_sidebar.md": "/_sidebar.md",
+      },
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+</body>
+</html>
